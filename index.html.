@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13091c">
+  <title>SARA PRIVÉ | Conteúdo Exclusivo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">SARA <span>PRIVÉ</span></div>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="login.html">Minha conta</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+
+    <span class="tag">✨ BEM-VINDO(A) À SARA PRIVÉ</span>
+
+    <h1>
+      Um mundo de<br>
+      <span>conteúdo exclusivo</span>
+    </h1>
+
+    <p>
+      Escolha seu pacote favorito, faça seu pagamento
+      via PIX e receba seu acesso diretamente pelo site.
+    </p>
+
+    <a href="catalogo.html" class="btn">
+      CONHECER CATÁLOGO →
+    </a>
+
+    <div class="info">
+      🔒 Compra com acesso individual<br>
+      💜 Liberação após confirmação do pagamento
+    </div>
+
+  </div>
+
+  <div class="hero-card">
+    <div class="circle">💜</div>
+    <h2>SARA PRIVÉ</h2>
+    <p>EXPERIÊNCIA EXCLUSIVA</p>
+    <span>PREMIUM COLLECTION</span>
+  </div>
+</section>
+
+<section class="benefits">
+
+  <h2>Como funciona?</h2>
+
+  <div class="benefit-grid">
+
+    <div class="benefit">
+      <h3>01. Escolha</h3>
+      <p>Escolha seu pacote favorito no catálogo.</p>
+    </div>
+
+    <div class="benefit">
+      <h3>02. Pagamento</h3>
+      <p>Realize o pagamento através do PIX.</p>
+    </div>
+
+    <div class="benefit">
+      <h3>03. Acesso</h3>
+      <p>Após a confirmação, acesse seu conteúdo.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <h3>SARA <span>PRIVÉ</span></h3>
+  <p>© 2026 — Todos os direitos reservados.</p>
+  <p>Conteúdo destinado exclusivamente a maiores de 18 anos.</p>
+</footer>
+
+</body>
+</html>
