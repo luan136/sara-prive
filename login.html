@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | SARA PRIVÉ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">SARA <span>PRIVÉ</span></div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="cadastro.html">Criar conta</a>
+  </nav>
+</header>
+
+<section class="catalog">
+
+  <div class="product checkout-box">
+
+    <div class="product-icon">💜</div>
+
+    <h1>Bem-vindo(a) <span>de volta!</span></h1>
+
+    <p>Entre na sua conta para acessar suas compras.</p>
+
+    <form id="loginForm">
+
+      <label class="field">
+        Seu e-mail
+        <input
+          type="email"
+          id="email"
+          placeholder="Digite seu e-mail"
+          required
+        >
+      </label>
+
+      <label class="field">
+        Sua senha
+        <input
+          type="password"
+          id="senha"
+          placeholder="Digite sua senha"
+          required
+        >
+      </label>
+
+      <button type="submit" class="btn">
+        ENTRAR NA MINHA CONTA
+      </button>
+
+      <p id="mensagem"></p>
+
+    </form>
+
+    <div class="payment-info">
+      <p>Ainda não possui cadastro?</p>
+      <a href="cadastro.html" class="btn">
+        CRIAR MINHA CONTA
+      </a>
+    </div>
+
+    <a href="catalogo.html">← Voltar ao catálogo</a>
+
+  </div>
+
+</section>
+
+<footer>
+  <h3>SARA <span>PRIVÉ</span></h3>
+  <p>© 2026 — Todos os direitos reservados.</p>
+  <p>Somente para maiores de 18 anos.</p>
+</footer>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("mensagem").textContent =
+    "Aguarde: o sistema de login será conectado ao banco de dados.";
+});
+</script>
+
+</body>
+</html>
