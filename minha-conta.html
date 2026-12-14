@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha conta | SARA PRIVÉ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>SARA PRIVÉ</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="login.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="form-card">
+      <h2>Minha conta</h2>
+      <p>Bem-vindo à sua área de cliente!</p>
+
+      <div class="account-section">
+        <h3>Minhas compras</h3>
+        <p id="pedidos">Seus pedidos aparecerão aqui depois que o sistema for conectado.</p>
+      </div>
+
+      <div class="account-section">
+        <h3>Enviar comprovante PIX</h3>
+        <p>Selecione o comprovante do seu pagamento.</p>
+        <input type="file" id="comprovante" accept="image/*,.pdf">
+        <button type="button" id="enviarComprovante">Enviar comprovante</button>
+        <p id="mensagem"></p>
+      </div>
+
+      <div class="account-section">
+        <h3>Meus conteúdos</h3>
+        <p>Os conteúdos liberados após a confirmação do pagamento aparecerão aqui.</p>
+        <div id="conteudos">
+          Nenhum conteúdo liberado ainda.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("enviarComprovante").addEventListener("click", function() {
+      const arquivo = document.getElementById("comprovante").files[0];
+      const mensagem = document.getElementById("mensagem");
+
+      if (!arquivo) {
+        mensagem.textContent = "Selecione um comprovante primeiro.";
+        return;
+      }
+
+      mensagem.textContent =
+        "Tela preparada. O envio seguro será ativado quando conectarmos o sistema.";
+    });
+  </script>
+
+</body>
+</html>
