@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13091c">
+  <title>Pagamento | SARA PRIVÉ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">SARA <span>PRIVÉ</span></div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="login.html">Minha conta</a>
+  </nav>
+</header>
+
+<section class="catalog">
+
+  <div class="product checkout-box">
+
+    <span class="tag">🔒 FINALIZAÇÃO SEGURA</span>
+
+    <h1>Finalizar <span>compra</span></h1>
+
+    <p>Confira seu pacote antes de realizar o pagamento.</p>
+
+    <div class="payment-info">
+      <h2 id="produto">Seu pacote</h2>
+      <h3 id="preco">R$ 0,00</h3>
+    </div>
+
+    <h2>💜 Pagamento via PIX</h2>
+
+    <p>Copie a chave abaixo e realize o pagamento pelo aplicativo do seu banco.</p>
+
+    <div class="payment-info">
+      <p>CHAVE PIX</p>
+      <h3 id="pix">14365645650</h3>
+
+      <button class="btn" onclick="copiarPix()">
+        COPIAR CHAVE PIX
+      </button>
+
+      <p id="mensagem"></p>
+    </div>
+
+    <div class="payment-info">
+      <p>Após pagar, entre na sua conta e envie o comprovante para análise.</p>
+      <a href="cadastro.html" class="btn">CRIAR MINHA CONTA</a>
+      <br><br>
+      <a href="login.html" class="btn">JÁ TENHO CONTA</a>
+    </div>
+
+    <p class="tag">🔐 Liberação após confirmação manual.</p>
+
+    <a href="catalogo.html">← Voltar ao catálogo</a>
+
+  </div>
+
+</section>
+
+<footer>
+  <h3>SARA <span>PRIVÉ</span></h3>
+  <p>© 2026 — Todos os direitos reservados.</p>
+  <p>Somente para maiores de 18 anos.</p>
+</footer>
+
+<script>
+const pacotes = {
+  fotos: ["Pacote de Fotos — 70 fotos", "R$ 17,90"],
+  videos: ["Pacote de Vídeos — 40 vídeos", "R$ 27,90"],
+  combo: ["Combo Especial", "R$ 39,90"],
+  premium: ["Coleção Premium", "R$ 49,90"],
+  mensal: ["Acesso Mensal", "R$ 54,90"],
+  vip: ["Grupo VIP — Telegram", "R$ 15,90"]
+};
+
+const codigo = new URLSearchParams(
+  window.location.search
+).get("produto");
+
+const pacote = pacotes[codigo];
+
+if (pacote) {
+  document.getElementById("produto").textContent = pacote[0];
+  document.getElementById("preco").textContent = pacote[1];
+} else {
+  document.getElementById("produto").textContent =
+    "Escolha um pacote no catálogo";
+}
+
+function copiarPix() {
+  const chave = document.getElementById("pix").textContent;
+
+  navigator.clipboard.writeText(chave)
+    .then(() => {
+      document.getElementById("mensagem").textContent =
+        "Chave PIX copiada!";
+    })
+    .catch(() => {
+      document.getElementById("mensagem").textContent =
+        "Copie a chave manualmente.";
+    });
+}
+</script>
+
+</body>
+</html>
