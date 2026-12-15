@@ -2,89 +2,195 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#13091c">
-  <title>SARA PRIVÉ | Conteúdo Exclusivo</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#120b16">
+<title>SARA PRIVÉ</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#100b13;color:#fff;padding-bottom:85px}
+header{padding:24px 20px;background:#1b1020;border-bottom:1px solid #422444}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:#ff83c8}
+header p{color:#c6a9c1;font-size:12px;margin-top:5px}
+main{max-width:650px;margin:auto;padding:18px}
+section{display:none}
+section.active{display:block}
+.hero{background:linear-gradient(140deg,#48204a,#1c1025);padding:28px 20px;border-radius:22px;margin-bottom:22px}
+.hero h1{font-size:29px;margin-bottom:10px}
+.hero p{color:#e5c9df;line-height:1.5}
+.tag{color:#ff83c8;font-weight:bold;font-size:12px;margin-bottom:12px}
+h2{font-size:21px;margin:22px 0 14px}
+.card{background:#211727;border:1px solid #49304b;border-radius:17px;padding:18px;margin-bottom:14px}
+.card h3{color:#ff91d0;margin-bottom:9px}
+.card p{color:#d4c4d2;font-size:14px;line-height:1.5}
+.price{font-size:25px;font-weight:bold;margin:14px 0}
+button{border:0;border-radius:12px;padding:14px;background:#f16cba;color:#210e20;font-weight:bold;font-size:15px;width:100%;cursor:pointer}
+button:active{transform:scale(.98)}
+.secondary{background:#38243d;color:white;margin-top:10px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#1b1020;border-top:1px solid #49304b;display:flex;justify-content:space-around;padding:12px 4px max(12px,env(safe-area-inset-bottom));z-index:5}
+nav button{background:transparent;color:#d5bfd3;width:25%;font-size:12px;padding:8px 2px}
+nav button.active{color:#ff83c8}
+.notice{font-size:12px;color:#bca8ba;line-height:1.5;margin:15px 0}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-content{background:#211727;border:1px solid #74466f;border-radius:20px;padding:22px;width:100%;max-width:420px}
+.modal-content h2{margin:0 0 12px;color:#ff91d0}
+.modal-content p{line-height:1.6;color:#e4d4e2;margin-bottom:12px}
+.pix{background:#120d16;border-radius:10px;padding:14px;word-break:break-all;margin:12px 0}
+footer{text-align:center;color:#9f8b9d;font-size:11px;padding:20px}
+</style>
 </head>
-
 <body>
 
-<header class="header">
-  <div class="logo">SARA <span>PRIVÉ</span></div>
-
-  <nav>
-    <a href="index.html">Início</a>
-    <a href="catalogo.html">Catálogo</a>
-    <a href="login.html">Minha conta</a>
-  </nav>
+<header>
+  <div class="logo">SARA PRIVÉ</div>
+  <p>Sua coleção exclusiva começa aqui.</p>
 </header>
 
-<section class="hero">
-  <div class="hero-content">
-
-    <span class="tag">✨ BEM-VINDO(A) À SARA PRIVÉ</span>
-
-    <h1>
-      Um mundo de<br>
-      <span>conteúdo exclusivo</span>
-    </h1>
-
-    <p>
-      Escolha seu pacote favorito, faça seu pagamento
-      via PIX e receba seu acesso diretamente pelo site.
-    </p>
-
-    <a href="catalogo.html" class="btn">
-      CONHECER CATÁLOGO →
-    </a>
-
-    <div class="info">
-      🔒 Compra com acesso individual<br>
-      💜 Liberação após confirmação do pagamento
-    </div>
-
+<main>
+<section id="inicio" class="active">
+  <div class="hero">
+    <div class="tag">BEM-VINDA À SARA PRIVÉ</div>
+    <h1>Um espaço exclusivo para você.</h1>
+    <p>Conheça nossos pacotes e escolha a opção que combina com você.</p>
+    <br>
+    <button onclick="showPage('pacotes')">VER PACOTES</button>
   </div>
-
-  <div class="hero-card">
-    <div class="circle">💜</div>
-    <h2>SARA PRIVÉ</h2>
-    <p>EXPERIÊNCIA EXCLUSIVA</p>
-    <span>PREMIUM COLLECTION</span>
-  </div>
-</section>
-
-<section class="benefits">
-
   <h2>Como funciona?</h2>
-
-  <div class="benefit-grid">
-
-    <div class="benefit">
-      <h3>01. Escolha</h3>
-      <p>Escolha seu pacote favorito no catálogo.</p>
-    </div>
-
-    <div class="benefit">
-      <h3>02. Pagamento</h3>
-      <p>Realize o pagamento através do PIX.</p>
-    </div>
-
-    <div class="benefit">
-      <h3>03. Acesso</h3>
-      <p>Após a confirmação, acesse seu conteúdo.</p>
-    </div>
-
+  <div class="card">
+    <h3>01. Escolha</h3>
+    <p>Escolha seu pacote favorito.</p>
   </div>
-
+  <div class="card">
+    <h3>02. Pagamento</h3>
+    <p>Confira as instruções de pagamento por PIX.</p>
+  </div>
+  <div class="card">
+    <h3>03. Acesso</h3>
+    <p>Após a confirmação do pagamento, combine a entrega do conteúdo.</p>
+  </div>
 </section>
 
-<footer>
-  <h3>SARA <span>PRIVÉ</span></h3>
-  <p>© 2026 — Todos os direitos reservados.</p>
-  <p>Conteúdo destinado exclusivamente a maiores de 18 anos.</p>
-</footer>
+<section id="pacotes">
+  <h2>✨ Nossos pacotes</h2>
 
+  <div class="card">
+    <h3>Pacote de Fotos</h3>
+    <p>70 fotos exclusivas.</p>
+    <div class="price">R$ 17,90</div>
+    <button onclick="buy('Pacote de Fotos','17,90')">ESCOLHER PACOTE</button>
+  </div>
+
+  <div class="card">
+    <h3>Pacote de Vídeos</h3>
+    <p>40 vídeos exclusivos.</p>
+    <div class="price">R$ 27,90</div>
+    <button onclick="buy('Pacote de Vídeos','27,90')">ESCOLHER PACOTE</button>
+  </div>
+
+  <div class="card">
+    <h3>Combo Especial</h3>
+    <p>100 fotos + 60 vídeos.</p>
+    <div class="price">R$ 39,90</div>
+    <button onclick="buy('Combo Especial','39,90')">ESCOLHER PACOTE</button>
+  </div>
+
+  <div class="card">
+    <h3>Coleção Premium</h3>
+    <p>150 fotos + 90 vídeos.</p>
+    <div class="price">R$ 49,90</div>
+    <button onclick="buy('Coleção Premium','49,90')">ESCOLHER PACOTE</button>
+  </div>
+
+  <div class="card">
+    <h3>Acesso Mensal</h3>
+    <p>180 fotos + 120 vídeos.</p>
+    <div class="price">R$ 54,90</div>
+    <button onclick="buy('Acesso Mensal','54,90')">ESCOLHER PACOTE</button>
+  </div>
+</section>
+
+<section id="vip">
+  <h2>💜 Grupo VIP</h2>
+  <div class="card">
+    <h3>Acesso ao Grupo VIP</h3>
+    <p>Confira as condições de acesso ao grupo exclusivo.</p>
+    <div class="price">R$ 15,90</div>
+    <button onclick="buy('Grupo VIP Telegram','15,90')">QUERO ACESSAR</button>
+  </div>
+  <p class="notice">O acesso ao grupo é liberado após a confirmação do pagamento e a verificação da elegibilidade.</p>
+</section>
+
+<section id="ajuda">
+  <h2>📩 Atendimento</h2>
+  <div class="card">
+    <h3>Precisa de ajuda?</h3>
+    <p>Em caso de dúvidas sobre pacotes, pagamentos ou entrega, entre em contato pelo canal de atendimento informado pela loja.</p>
+  </div>
+  <p class="notice">A entrega é combinada após a confirmação manual do pagamento. Não envie dados bancários ou senhas.</p>
+</section>
+</main>
+
+<nav>
+  <button class="active" onclick="showPage('inicio',this)">⌂<br>Início</button>
+  <button onclick="showPage('pacotes',this)">◇<br>Pacotes</button>
+  <button onclick="showPage('vip',this)">♡<br>VIP</button>
+  <button onclick="showPage('ajuda',this)">☏<br>Ajuda</button>
+</nav>
+
+<div class="modal" id="payment">
+  <div class="modal-content">
+    <h2>Seu pedido</h2>
+    <p id="chosen"></p>
+    <p>Chave PIX:</p>
+    <div class="pix" id="pixkey">14365645650</div>
+    <button onclick="copyPix()">COPIAR CHAVE PIX</button>
+    <p class="notice">Confira o nome do destinatário no aplicativo do seu banco antes de pagar. Depois, solicite a confirmação do pagamento pelo atendimento da loja.</p>
+    <button class="secondary" onclick="closeModal()">FECHAR</button>
+  </div>
+</div>
+
+<div class="modal" id="age">
+  <div class="modal-content">
+    <h2>Confirmação de idade</h2>
+    <p>Este espaço é destinado exclusivamente a pessoas maiores de 18 anos.</p>
+    <button onclick="acceptAge()">TENHO 18 ANOS OU MAIS</button>
+    <button class="secondary" onclick="leaveSite()">SAIR</button>
+  </div>
+</div>
+
+<footer> SARA PRIVÉ © 2026 · Acesso exclusivo para maiores de 18 anos.</footer>
+
+<script>
+function showPage(id,btn){
+  document.querySelectorAll('main section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  else document.querySelectorAll('nav button')[['inicio','pacotes','vip','ajuda'].indexOf(id)].classList.add('active');
+  window.scrollTo(0,0);
+}
+function buy(name,price){
+  document.getElementById('chosen').textContent=name+' — R$ '+price;
+  document.getElementById('payment').classList.add('show');
+}
+function closeModal(){document.getElementById('payment').classList.remove('show')}
+function copyPix(){
+  const key=document.getElementById('pixkey').textContent;
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(key).then(()=>alert('Chave PIX copiada!')).catch(()=>alert('Copie a chave manualmente.'));
+  }else{
+    alert('Copie a chave PIX: '+key);
+  }
+}
+function acceptAge(){
+  sessionStorage.setItem('ageAccepted','yes');
+  document.getElementById('age').classList.remove('show');
+}
+function leaveSite(){window.location.href='https://www.google.com'}
+if(!sessionStorage.getItem('ageAccepted')){
+  document.getElementById('age').classList.add('show');
+}
+</script>
 </body>
 </html>
